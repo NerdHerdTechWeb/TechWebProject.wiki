@@ -40,3 +40,6 @@ Mode rewrite attivo sarebbe ottimo ma non necessario
   >[Twig template](http://twig.sensiolabs.org/)
   
   >[Composer](https://getcomposer.org/)
+
+##Data scraping flow
+  >[Drawing](https://drive.google.com/open?id=0B_eywyl-dZ9oNVNQSXozV2lNZUk&authuser=0)
