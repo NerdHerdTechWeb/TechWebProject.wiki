@@ -1,9 +1,13 @@
-Architettura di base - minimum requirement
+### Minimum requirement
 
 ***
 
 PHP >= 5.4
 Mode rewrite attivo sarebbe ottimo ma non necessario
+***
+
+### Architettura di base
+
 ***
 
 ​L'applicazione gira su apache. Tramite un htaccess tutte le richieste vengono intercettate e riscritte sullo index.php.
