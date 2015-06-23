@@ -20,3 +20,23 @@ Mode rewrite attivo sarebbe ottimo ma non necessario
 1. Angular domina l'architettura funzionale a frontend, memorizzando dati nel dom, interagendo con le API esposte tramite slim, aggiornando viste e modelli in tempo reale. In sostanza, ricopre egregiamente tutto il lavoro sporco.
 1. Bootstrap domina anch'esso il frontend occupandosi dell'aspetto visuale e presentativo e adattando la grafica alle varie risoluzioni richieste dal visualizzatore (client).
 1. jQuery è un js framework integrato in questa app per completezza, per sopperire ad alcune complessità tecniche di Angular e a supporto di bootstrap (modali, alert, srollfix, accordion ecc)
+
+##Frontend Resources
+
+  >[Angular js](https://angularjs.org/)
+
+  >[Bower package manager for the web](http://bower.io/)
+
+  >[Bootstrap css & js](http://getbootstrap.com/getting-started/)
+
+  >[jQuery](https://jquery.com/)
+  
+##Backend Resources
+  
+  >[Easy RDF](http://www.easyrdf.org/)
+  
+  >[SLIM php light framework](http://docs-new.slimframework.com/)
+  
+  >[Twig template](http://twig.sensiolabs.org/)
+  
+  >[Composer](https://getcomposer.org/)
