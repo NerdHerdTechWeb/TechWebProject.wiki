@@ -42,4 +42,4 @@ Mode rewrite attivo sarebbe ottimo ma non necessario
   >[Composer](https://getcomposer.org/)
 
 ##Data scraping flow
-  >[Drawing](https://drive.google.com/open?id=0B_eywyl-dZ9oNVNQSXozV2lNZUk&authuser=0)
+![Data scraping flow](https://drive.google.com/open?id=0B_eywyl-dZ9oNVNQSXozV2lNZUk&authuser=0)
