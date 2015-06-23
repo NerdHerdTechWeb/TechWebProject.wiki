@@ -1,8 +1,11 @@
 Architettura di base - minimum requirement
---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+***
+
 PHP >= 5.4
 Mode rewrite attivo sarebbe ottimo ma non necessario
---------------------------------------------------------------------------
+***
+
 ​L'applicazione gira su apache. Tramite un htaccess tutte le richieste vengono intercettate e riscritte sullo index.php.
 Composer è un package manager a livello PHP
 Slim Framework, micro php framework, si occupa di gestire rotte, servizi API e ogni logica serverside.
