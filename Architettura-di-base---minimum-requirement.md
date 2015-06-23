@@ -43,3 +43,5 @@ Mode rewrite attivo sarebbe ottimo ma non necessario
 
 ##Data scraping flow
 ![Data scraping flow](https://lh5.googleusercontent.com/ztwPaLL7R93scfsOKNOUar46ZFMaqYoZ8jNOhUOg0XuFI8J52lngPmH8oeJqki3x6PSb6DRuc-7UcTg=w1576-h655-rw)
+
+  >[Drawing](https://drive.google.com/open?id=0B_eywyl-dZ9oNVNQSXozV2lNZUk&authuser=0)
