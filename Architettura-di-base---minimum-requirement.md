@@ -2,8 +2,8 @@
 
 ***
 
-1 PHP >= 5.4
-2 Mode rewrite attivo sarebbe ottimo ma non necessario
+-PHP >= 5.4
+-Mode rewrite attivo sarebbe ottimo ma non necessario
 ***
 
 ### Architettura di base
