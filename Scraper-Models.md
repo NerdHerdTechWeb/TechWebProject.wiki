@@ -1,4 +1,3 @@
-### Data Scraping
 ***
 
 * ​classe Data_Scraper all'interno della folder app/models che funge da container per i vari metodi di scraping
